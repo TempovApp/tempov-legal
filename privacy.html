@@ -36,7 +36,7 @@
 <body>
 <img class="logo" src="tempov.png" alt="Tempov" />
 <h1 data-i18n="title">Politique de confidentialité de Tempov</h1>
-<p class="updated" data-i18n="updated">Dernière mise à jour : 22 août 2026</p>
+<p class="updated" data-i18n="updated">Dernière mise à jour : 13 décembre 2026</p>
 
 <div data-i18n-html="body"></div>
 
@@ -44,7 +44,7 @@
   var i18n = {
     fr: {
       title: "Politique de confidentialité de Tempov",
-      updated: "Dernière mise à jour : 22 août 2026",
+      updated: "Dernière mise à jour : 13 décembre 2026",
       body: `
         <p>Tempov ("nous") édite l'application mobile Tempov, disponible sur iOS et Android. Cette politique décrit quelles données nous collectons, pourquoi, et comment elles sont utilisées.</p>
 
@@ -61,7 +61,7 @@
           <tr><td>Réponses données à l'inscription (genre, date de naissance, niveau et objectifs de concentration, types d'activités)</td><td>Personnaliser l'app ; comprendre et améliorer le parcours d'inscription (conservé même si l'inscription n'est pas terminée, associé à un identifiant d'appareil anonyme)</td></tr>
           <tr><td>Identifiant de compte, identifiant d'appareil</td><td>Authentification, prévention de la fraude (notamment sur le parrainage), analyse du parcours d'inscription</td></tr>
           <tr><td>Jeton de notification push</td><td>Vous envoyer des notifications quand l'app est fermée</td></tr>
-          <tr><td>Historique d'achats (abonnements)</td><td>Gérer votre abonnement et débloquer les fonctionnalités Pro, via Apple/RevenueCat</td></tr>
+          <tr><td>Historique d'achats (abonnements)</td><td>Gérer votre abonnement et débloquer les fonctionnalités Pro, via Apple, Google, Stripe et RevenueCat</td></tr>
           <tr><td>Interaction avec l'app</td><td>Calculer le classement ELO, les défis, améliorer les fonctionnalités</td></tr>
           <tr><td>Données de pannes et de performance</td><td>Diagnostiquer les bugs, améliorer la stabilité et les performances</td></tr>
         </table>
@@ -71,11 +71,26 @@
           <li>Nous ne vendons aucune donnée personnelle.</li>
           <li>Nous ne partageons aucune donnée avec des régies publicitaires tierces ou des data brokers.</li>
           <li>Nous n'utilisons vos données à aucune fin de suivi publicitaire (tracking) au sens de la définition d'Apple.</li>
-          <li>Les informations de paiement (numéro de carte, etc.) ne transitent jamais par nos serveurs : les abonnements sont gérés directement par Apple (In-App Purchase / RevenueCat).</li>
+          <li>Les informations de paiement (numéro de carte, etc.) ne transitent jamais par nos serveurs : les abonnements sont traités par Apple (App Store), Google (Google Play) ou Stripe (web), et gérés sur mobile avec RevenueCat.</li>
         </ul>
 
         <h2>Où sont stockées vos données</h2>
         <p>Vos données sont hébergées chez Supabase (base de données et authentification), sur des serveurs situés dans l'Union européenne.</p>
+
+        <h2>Services tiers</h2>
+        <ul>
+          <li><strong>Supabase</strong> : hébergement, base de données, authentification, fichiers.</li>
+          <li><strong>Apple Plans</strong> (iOS) et <strong>OpenFreeMap</strong> (Android) : affichage de la carte. Le fournisseur reçoit votre adresse IP et la zone affichée. Sur le web : CARTO et Esri.</li>
+          <li><strong>OpenStreetMap Nominatim</strong> : recherche de lieux. Reçoit le texte recherché et la zone de la carte.</li>
+          <li><strong>BigDataCloud</strong> : reçoit vos coordonnées GPS pour déterminer le pays, la région et la ville, uniquement si vous avez autorisé la localisation.</li>
+          <li><strong>Sentry</strong> (pannes et performance), <strong>Expo</strong> (notifications push), <strong>RevenueCat</strong> et <strong>Stripe</strong> (abonnements).</li>
+        </ul>
+
+        <h2>Google Agenda (facultatif)</h2>
+        <p>Si vous connectez Google Agenda, Tempov y accède en lecture seule pour comparer une session aux événements du même créneau et la marquer comme vérifiée. Le contenu des événements n'est pas enregistré. Nous conservons un jeton d'accès jusqu'à ce que vous déconnectiez l'agenda dans les réglages ou supprimiez votre compte. L'utilisation des informations reçues des API Google respecte la <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, y compris les exigences d'utilisation limitée.</p>
+
+        <h2>Âge minimum</h2>
+        <p>Tempov est réservé aux personnes d'au moins 16 ans.</p>
 
         <h2>Vos droits</h2>
         <p>Conformément au RGPD, vous pouvez à tout moment demander l'accès, la rectification ou la suppression de vos données. Vous pouvez supprimer votre compte directement depuis l'app (Profil → Paramètres → Supprimer mon compte), ce qui efface définitivement vos données. Pour toute autre demande, contactez <a href="mailto:contact@tempov.app">contact@tempov.app</a>.</p>
@@ -89,7 +104,7 @@
     },
     en: {
       title: "Tempov Privacy Policy",
-      updated: "Last updated: August 22, 2026",
+      updated: "Last updated: December 13, 2026",
       body: `
         <p>Tempov ("we") publishes the Tempov mobile app, available on iOS and Android. This policy describes what data we collect, why, and how it is used.</p>
 
@@ -106,7 +121,7 @@
           <tr><td>Sign-up answers (gender, date of birth, focus level and goals, activity types)</td><td>Personalize the app; understand and improve the sign-up flow (kept even if sign-up isn't completed, tied to an anonymous device identifier)</td></tr>
           <tr><td>Account identifier, device identifier</td><td>Authentication, fraud prevention (notably for referrals), sign-up flow analytics</td></tr>
           <tr><td>Push notification token</td><td>Send you notifications when the app is closed</td></tr>
-          <tr><td>Purchase history (subscriptions)</td><td>Manage your subscription and unlock Pro features, via Apple/RevenueCat</td></tr>
+          <tr><td>Purchase history (subscriptions)</td><td>Manage your subscription and unlock Pro features, via Apple, Google, Stripe and RevenueCat</td></tr>
           <tr><td>App interaction</td><td>Compute ELO ranking, challenges, improve features</td></tr>
           <tr><td>Crash and performance data</td><td>Diagnose bugs, improve stability and performance</td></tr>
         </table>
@@ -116,11 +131,26 @@
           <li>We do not sell any personal data.</li>
           <li>We do not share any data with third-party advertising networks or data brokers.</li>
           <li>We do not use your data for any advertising tracking purpose as defined by Apple.</li>
-          <li>Payment information (card numbers, etc.) never passes through our servers: subscriptions are handled directly by Apple (In-App Purchase / RevenueCat).</li>
+          <li>Payment information (card numbers, etc.) never passes through our servers: subscriptions are processed by Apple (App Store), Google (Google Play) or Stripe (web), and managed on mobile with RevenueCat.</li>
         </ul>
 
         <h2>Where your data is stored</h2>
         <p>Your data is hosted with Supabase (database and authentication), on servers located in the European Union.</p>
+
+        <h2>Third-party services</h2>
+        <ul>
+          <li><strong>Supabase</strong>: hosting, database, authentication, files.</li>
+          <li><strong>Apple Maps</strong> (iOS) and <strong>OpenFreeMap</strong> (Android): map display. The provider receives your IP address and the area shown. On the web: CARTO and Esri.</li>
+          <li><strong>OpenStreetMap Nominatim</strong>: place search. Receives the text searched and the map area.</li>
+          <li><strong>BigDataCloud</strong>: receives your GPS coordinates to determine country, region and city, only if you have allowed location access.</li>
+          <li><strong>Sentry</strong> (crashes and performance), <strong>Expo</strong> (push notifications), <strong>RevenueCat</strong> and <strong>Stripe</strong> (subscriptions).</li>
+        </ul>
+
+        <h2>Google Calendar (optional)</h2>
+        <p>If you connect Google Calendar, Tempov gets read-only access to compare a session with the events in the same time slot and mark it as verified. Event content is not saved. We keep an access token until you disconnect the calendar in settings or delete your account. Use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+        <h2>Minimum age</h2>
+        <p>Tempov is for people aged 16 or over.</p>
 
         <h2>Your rights</h2>
         <p>Under GDPR, you can request access, correction, or deletion of your data at any time. You can delete your account directly from the app (Profile → Settings → Delete my account), which permanently erases your data. For any other request, contact <a href="mailto:contact@tempov.app">contact@tempov.app</a>.</p>
